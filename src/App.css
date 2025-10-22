@@ -1,0 +1,36 @@
+.App {
+  text-align: center;
+  font-family: "Poppins", Arial, sans-serif;
+  padding: 20px;
+  background-color: #750192;
+  min-height: 100vh;
+}
+
+.product-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.search-bar {
+  padding: 10px;
+  margin-bottom: 20px;
+  width: 250px;
+  border-radius: 8px;
+  border: 1px solid #8a0261;
+  font-size: 16px;
+  outline: none;
+  background-color: #8104a3ff;
+  color: white;
+  box-shadow: 
+    0 1px 2px 1px aqua,
+    0 2px 3px 2px aqua,
+    1px 0 3px 1px aqua;
+}
+
+.search-bar:focus {
+  border-color: #01356c;
+  background-color: aqua;
+}
+
